@@ -16,7 +16,7 @@
   }
   apply();
   media.addEventListener('change', apply);
-  window.addEventListener('storage', event => {
+  window.addEventListener('storage', (event) => {
     if (event.key === 'aderion-theme' || event.key === null) apply();
   });
 })();

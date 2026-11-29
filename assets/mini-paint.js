@@ -178,7 +178,7 @@
     }
   }
 
-  document.addEventListener('aderion-theme-change', event => syncThemeUI(event.detail));
+  document.addEventListener('aderion-theme-change', (event) => syncThemeUI(event.detail));
   themeToggleBtn?.addEventListener('click', () => {
     const next = rootEl.dataset.theme === 'dark' ? 'light' : 'dark';
     syncThemeUI(next);

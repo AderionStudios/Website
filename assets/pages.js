@@ -381,7 +381,8 @@ function applyLiveProfile(card, p) {
 
   const nameEl = card.querySelector('.member-identity h3');
   const resolvedName = p.globalName || p.username;
-  if (resolvedName && nameEl && !card.hasAttribute('data-name-pinned')) nameEl.textContent = resolvedName;
+  if (resolvedName && nameEl && !card.hasAttribute('data-name-pinned'))
+    nameEl.textContent = resolvedName;
 
   if (p.username) {
     const identityEl = card.querySelector('.member-identity');

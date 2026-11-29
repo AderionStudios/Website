@@ -413,7 +413,7 @@ themeBtn?.addEventListener('click', () =>
   setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark', true),
 );
 
-document.addEventListener('aderion-theme-change', event => setTheme(event.detail));
+document.addEventListener('aderion-theme-change', (event) => setTheme(event.detail));
 const header = document.querySelector('#siteHeader');
 const progressBar = document.querySelector('#progressBar');
 const menuToggle = document.querySelector('#menuToggle');
