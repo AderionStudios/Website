@@ -45,7 +45,7 @@
       ]
     },
     {
-      "id": "technical",
+      "id": "management",
       "code": "02",
       "badge": "DEP // 02",
       "title_tr": "Stüdyo Yönetimi",
@@ -99,8 +99,8 @@
       "id": "art",
       "code": "03",
       "badge": "DEP // 03",
-      "title_tr": "Teknik Sanat Departmanı",
-      "title_en": "Technical Art Department",
+      "title_tr": "Sanat Departmanı",
+      "title_en": "Art Department",
       "members": [
         {
           "id": "shape",
