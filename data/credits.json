@@ -63,6 +63,31 @@
       ]
     },
     {
+      "id": "Art",
+      "code": "03",
+      "badge": "DEP // 03",
+      "title_tr": "SANAT & KONSEPT",
+      "title_en": "ART & CONCEPT",
+      "members": [
+        { 
+          "id": "shape",
+          "discordId": "984218961572937738",
+          "roleBadge": "Art Director",
+          "role_tr": "Sanat Direktörü",
+          "role_en": "Art Director",
+          "meta_tr": "Sanat Departmanı",
+          "meta_en": "Art Department",
+          "pronouns": "she/her",
+          "avatarExt": "png",
+          "bannerExt": "gif",
+          "name": "Shape",
+          "handle": "@shapeguy",
+          "links": {
+          }
+        }
+      ]
+    },
+    {
       "id": "art",
       "code": "03",
       "badge": "DEP // 03",
