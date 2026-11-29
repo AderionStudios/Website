@@ -1,3 +1,4 @@
+
 {
   "departments": [
     {
@@ -63,16 +64,16 @@
       ]
     },
     {
-      "id": "Art",
+      "id": "art",
       "code": "03",
       "badge": "DEP // 03",
-      "title_tr": "SANAT & KONSEPT",
-      "title_en": "ART & CONCEPT",
+      "title_tr": "SANAT DEPARTMANI",
+      "title_en": "ART DEPARTMENT",
       "members": [
-        { 
+        {
           "id": "shape",
           "discordId": "984218961572937738",
-          "roleBadge": "Art Director",
+          "roleBadge": "ART DIRECTOR",
           "role_tr": "Sanat Direktörü",
           "role_en": "Art Director",
           "meta_tr": "Sanat Departmanı",
@@ -83,22 +84,13 @@
           "name": "Shape",
           "handle": "@shapeguy",
           "links": { "discord": "https://discord.com/users/984218961572937738" }
-        }
-      ]
-    },
-    {
-      "id": "art",
-      "code": "03",
-      "badge": "DEP // 03",
-      "title_tr": "SANAT & KONSEPT",
-      "title_en": "ART & CONCEPT",
-      "members": [
+        },
         {
           "id": "lazona",
           "discordId": "1218982625423659129",
-          "roleBadge": "ART",
-          "role_tr": "Sanatçı & İllüstratör",
-          "role_en": "Artist & Illustrator",
+          "roleBadge": "ART PERSONNEL",
+          "role_tr": "Sanat Departmanı Personeli",
+          "role_en": "Art Department Personnel",
           "meta_tr": "Sanat Departmanı",
           "meta_en": "Art Department",
           "pronouns": "he/him",
