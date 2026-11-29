@@ -48,8 +48,8 @@
       "id": "technical",
       "code": "02",
       "badge": "DEP // 02",
-      "title_tr": "Teknik Sanat Departmanı",
-      "title_en": "Technical Art Department",
+      "title_tr": "Stüdyo Yönetimi",
+      "title_en": "Studio Management",
       "members": [
         {
           "id": "flaouve",
@@ -57,8 +57,8 @@
           "roleBadge": "Director",
           "role_tr": "Direktör",
           "role_en": "Director",
-          "meta_tr": "Stüdyo Yönetimi",
-          "meta_en": "Studio Management",
+          "meta_tr": "Teknik Sanat Departmanı",
+          "meta_en": "Technical Art Department",
           "bubble_tr": "KISS",
           "bubble_en": "KISS",
           "pronouns": "they/them and Any „(-innen)“",
@@ -80,8 +80,8 @@
       "id": "art",
       "code": "03",
       "badge": "DEP // 03",
-      "title_tr": "Sanat Departmanı",
-      "title_en": "Art Department",
+      "title_tr": "Stüdyo Yönetimi",
+      "title_en": "Studio Management",
       "members": [
         {
           "id": "lazona",
@@ -89,8 +89,8 @@
           "roleBadge": "Assistant Director",
           "role_tr": "Yardımcı Direktör",
           "role_en": "Assistant Director",
-          "meta_tr": "Stüdyo Yönetimi",
-          "meta_en": "Studio Management",
+          "meta_tr": "Teknik Sanat Departmanı",
+          "meta_en": "Technical Art Department",
           "pronouns": "he/him",
           "avatarExt": "png",
           "bannerExt": "gif",
