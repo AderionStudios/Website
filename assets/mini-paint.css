@@ -147,8 +147,8 @@ a {
   display: block;
   object-fit: cover;
   border-radius: 50%;
-  background: #09101d;
-  border: 1px solid rgba(129, 158, 224, 0.28);
+  background: #e8dbd1;
+  border: 1px solid rgba(153, 119, 72, 0.38);
   box-shadow: 0 6px 16px rgba(8, 16, 34, 0.16);
 }
 

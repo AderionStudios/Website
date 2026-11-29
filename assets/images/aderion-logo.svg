@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Aderion Studios emblem">
+  <defs>
+    <clipPath id="cardClip">
+      <path d="M180 96 L332 96 A16 16 0 0 0 348 112 L348 400 A16 16 0 0 0 332 416 L180 416 A16 16 0 0 0 164 400 L164 112 A16 16 0 0 0 180 96 Z"/>
+    </clipPath>
+    <mask id="slashCutout">
+      <rect width="512" height="512" fill="#ffffff"/>
+      <path d="M104 374 C172 302 288 188 410 74 L424 88 C302 204 188 318 118 388 Z" fill="#000000"/>
+    </mask>
+  </defs>
+
+  <!-- Warm parchment background -->
+  <rect width="512" height="512" fill="#e8dbd1"/>
+
+  <!-- Emblem group masked by diagonal slash halo -->
+  <g mask="url(#slashCutout)">
+    <!-- Outer frame -->
+    <rect x="148" y="74" width="216" height="364" fill="none" stroke="#997748" stroke-width="3.2"/>
+    <rect x="155" y="81" width="202" height="350" fill="none" stroke="#997748" stroke-width="1.4"/>
+
+    <!-- Top & bottom center triangles -->
+    <polygon points="256,56 266,74 246,74" fill="#997748"/>
+    <polygon points="256,456 266,438 246,438" fill="#997748"/>
+
+    <!-- Top & bottom small center ornaments -->
+    <circle cx="256" cy="88" r="3.6" fill="#997748"/>
+    <circle cx="244" cy="88" r="1.6" fill="#997748"/>
+    <circle cx="268" cy="88" r="1.6" fill="#997748"/>
+    <circle cx="256" cy="424" r="3.6" fill="#997748"/>
+    <circle cx="244" cy="424" r="1.6" fill="#997748"/>
+    <circle cx="268" cy="424" r="1.6" fill="#997748"/>
+
+    <!-- Corner diamonds -->
+    <polygon points="158,84 164,90 158,96 152,90" fill="#997748"/>
+    <polygon points="354,84 360,90 354,96 348,90" fill="#997748"/>
+    <polygon points="158,416 164,422 158,428 152,422" fill="#997748"/>
+    <polygon points="354,416 360,422 354,428 348,422" fill="#997748"/>
+
+    <!-- Crimson inner card -->
+    <path d="M180 96 L332 96 A16 16 0 0 0 348 112 L348 400 A16 16 0 0 0 332 416 L180 416 A16 16 0 0 0 164 400 L164 112 A16 16 0 0 0 180 96 Z" fill="#8b1112" stroke="#997748" stroke-width="1.6"/>
+
+    <!-- Card interior details -->
+    <g clip-path="url(#cardClip)">
+      <!-- Gold vertical & arch lines -->
+      <line x1="256" y1="96" x2="256" y2="122" stroke="#d4b27a" stroke-width="2"/>
+      <path d="M192 380 L192 186 A64 64 0 0 1 320 186 L320 380" fill="none" stroke="#d4b27a" stroke-width="2.2"/>
+      <line x1="184" y1="220" x2="184" y2="365" stroke="#d4b27a" stroke-width="1.2"/>
+      <line x1="328" y1="220" x2="328" y2="365" stroke="#d4b27a" stroke-width="1.2"/>
+
+      <!-- Small stars & dots inside arch -->
+      <path d="M276 148 L278.5 154.5 L285 157 L278.5 159.5 L276 166 L273.5 159.5 L267 157 L273.5 154.5 Z" fill="#d4b27a"/>
+      <circle cx="192" cy="226" r="2.4" fill="#e8dbd1"/>
+      <circle cx="320" cy="196" r="2.2" fill="#e8dbd1"/>
+
+      <!-- Center 4-point star above pen nib -->
+      <path d="M256 246 L259 256 L268 259 L259 262 L256 272 L253 262 L244 259 L253 256 Z" fill="#d4b27a"/>
+      <line x1="256" y1="270" x2="256" y2="290" stroke="#d4b27a" stroke-width="1.6"/>
+
+      <!-- Stylized clouds at bottom left & right -->
+      <path d="M162 418 L162 344 C172 342 180 350 183 360 C192 356 202 362 204 373 C214 372 222 380 222 392 C230 394 234 405 230 418 Z" fill="#f3ebe3" stroke="#997748" stroke-width="1.6"/>
+      <path d="M350 418 L350 330 C338 332 330 342 328 354 C318 352 308 360 306 372 C296 374 289 384 290 395 C282 398 280 408 284 418 Z" fill="#f3ebe3" stroke="#997748" stroke-width="1.6"/>
+
+      <!-- Fountain pen nib -->
+      <path d="M256 276 C264 312 276 348 296 374 L276 418 L236 418 L216 374 C236 348 248 312 256 276 Z" fill="#f3ebe3" stroke="#997748" stroke-width="2.2" stroke-linejoin="round"/>
+      <!-- Nib slit & breather hole -->
+      <line x1="256" y1="278" x2="256" y2="418" stroke="#997748" stroke-width="2.2"/>
+      <circle cx="256" cy="370" r="6.5" fill="#997748"/>
+    </g>
+  </g>
+
+  <!-- Diagonal crimson brush slash -->
+  <path d="M90 392 C148 338 222 266 292 198 C342 150 386 106 424 68 C390 108 350 154 302 204 C236 274 162 342 90 392 Z" fill="#a11415"/>
+  <path d="M106 378 C166 318 246 240 318 170 C362 126 394 94 416 74 C392 104 358 142 316 186 C248 258 176 326 112 382 Z" fill="#b31618"/>
+  <path d="M134 344 C194 288 268 216 340 146" fill="none" stroke="#f3ebe3" stroke-width="1.8" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Brush splatter dots -->
+  <circle cx="386" cy="126" r="2.2" fill="#a11415"/>
+  <circle cx="394" cy="116" r="1.4" fill="#a11415"/>
+  <circle cx="378" cy="108" r="1.8" fill="#a11415"/>
+  <circle cx="366" cy="114" r="1.2" fill="#a11415"/>
+  <circle cx="136" cy="364" r="2" fill="#a11415"/>
+  <circle cx="144" cy="374" r="1.3" fill="#a11415"/>
+  <circle cx="124" cy="358" r="1.5" fill="#a11415"/>
+</svg>

@@ -29,7 +29,7 @@ h2 em,h1 em{font-family:var(--serif);font-weight:500;letter-spacing:-.07em;color
 .site-header.scrolled{box-shadow:0 10px 34px rgba(35,57,95,.035)}
 .nav-shell{height:86px;display:flex;justify-content:space-between;align-items:center;gap:36px}
 .brand{display:flex;align-items:center;gap:11px;flex-shrink:0;position:relative;z-index:55}
-.brand-mark{width:41px;height:41px;display:block;object-fit:cover;border-radius:50%;overflow:hidden;background:#09101d;border:1px solid rgba(129,158,224,.28);box-shadow:0 10px 26px rgba(8,16,34,.18)}
+.brand-mark{width:41px;height:41px;display:block;object-fit:cover;border-radius:50%;overflow:hidden;background:#e8dbd1;border:1px solid rgba(153,119,72,.38);box-shadow:0 10px 26px rgba(8,16,34,.18)}
 .brand-mark-image{flex-shrink:0}
 .brand-copy{display:flex;flex-direction:column;line-height:1.03;letter-spacing:.17em}
 .brand-copy strong{font:800 19px/1.05 var(--heading);letter-spacing:.09em}
@@ -487,7 +487,7 @@ h2 em,h1 em{font-family:var(--serif);font-weight:500;letter-spacing:-.07em;color
 :root[data-theme="dark"] ::selection{background:#45699d;color:#fff}
 :root[data-theme="dark"] .site-header{background:rgba(15,23,35,.93);border-bottom-color:#283a51}
 :root[data-theme="dark"] .site-header.scrolled{box-shadow:0 12px 28px rgba(0,0,0,.18)}
-:root[data-theme="dark"] .brand-mark{background:#08101e;border-color:rgba(181,205,248,.24);box-shadow:0 12px 28px rgba(0,0,0,.34)}
+:root[data-theme="dark"] .brand-mark{background:#e8dbd1;border-color:rgba(212,178,122,.34);box-shadow:0 12px 28px rgba(0,0,0,.34)}
 :root[data-theme="dark"] .desktop-nav a{color:#a0b1c8}
 :root[data-theme="dark"] .desktop-nav a:hover,:root[data-theme="dark"] .desktop-nav a.active{color:#f3f7ff}
 :root[data-theme="dark"] .lang-btn{color:#cfdef0}
