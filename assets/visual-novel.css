@@ -2,7 +2,7 @@
 .vn-cover{height:400px;position:relative;isolation:isolate;background:var(--bg)}
 .vn-cover-image,.vn-cover-shade{position:absolute;inset:0;width:100%;height:100%;-webkit-mask-image:linear-gradient(to bottom,#000 30%,rgba(0,0,0,.85) 45%,rgba(0,0,0,.35) 65%,rgba(0,0,0,.08) 82%,transparent 100%);mask-image:linear-gradient(to bottom,#000 30%,rgba(0,0,0,.85) 45%,rgba(0,0,0,.35) 65%,rgba(0,0,0,.08) 82%,transparent 100%)}
 .vn-cover-image{object-fit:cover;object-position:50% 39%}
-.vn-cover-shade{background:linear-gradient(90deg,rgba(12,23,40,.64),rgba(12,23,40,.05) 70%),linear-gradient(0deg,rgba(12,23,40,.58),transparent 60%)}
+.vn-cover-shade{background:linear-gradient(90deg,rgba(44,8,12,.64),rgba(44,8,12,.05) 70%),linear-gradient(0deg,rgba(44,8,12,.58),transparent 60%)}
 .vn-cover-content{position:relative;height:100%;padding-top:30px;display:flex;justify-content:space-between;align-items:flex-start;gap:24px}
 .vn-cover-note{font-size:9px;letter-spacing:.16em;color:#fff;padding:10px 13px;border:1px solid #ffffff45;border-radius:4px;background:#16213455}
 .vn-project{position:relative;padding-bottom:94px}

@@ -1,0 +1,85 @@
+:root {
+  --ink:#272226; --ink-deep:#201d20; --sub:#625b60; --bg:#f5f3ee; --soft:#eeebe5;
+  --paper:#fffcf7; --stroke:#d8d2ca; --blue:#aa7378; --blue-deep:#852b40;
+  --surface:#fffdfa; --surface-soft:#f3f0eb; --accent:#87273e;
+  --heading:Georgia,"Times New Roman",serif; --body:"DM Sans",Arial,sans-serif;
+  --display:Georgia,"Times New Roman",serif; --metal:#d9bb89; --night:#19171c;
+}
+:root[data-theme="dark"] {
+  --ink:#f4efea; --ink-deep:#faf4ea; --sub:#c2b8bc; --bg:#211e22; --soft:#29252a;
+  --paper:#282429; --stroke:#51484c; --blue:#d29b9d; --blue-deep:#edafb5;
+  --surface:#282429; --surface-soft:#302b30; --accent:#edafb5;
+}
+html body {background:var(--bg);color:var(--ink)}
+html .site-header {background:var(--night);border-bottom:1px solid #474044;color:#f5f0e8}
+html .nav-shell {height:76px;gap:22px}
+html .brand-mark {width:31px;height:44px;object-fit:contain;background:transparent;border:0;border-radius:0;box-shadow:none}
+html .brand-copy strong {font:400 21px/1 var(--display);letter-spacing:.13em}
+html .brand-copy small {font:600 9px/1 var(--body);color:var(--metal);letter-spacing:.47em}
+.brand-period,.hero-orbit {display:none}
+html .site-header .desktop-nav a,html .site-header .lang-btn {color:#d6d0d1}
+html .site-header .desktop-nav a:is(:hover,.active) {color:#ffdfaa}
+html .site-header :is(.theme-toggle,.menu-toggle) {background:#28252a;border-color:#51494d;color:#f2e2cc}
+html .site-header .menu-toggle span {background:#eee5db}
+html .site-header .nav-contact {background:#f1e9db;color:#292226;border-radius:3px}
+html .site-header .nav-contact span:last-child {color:inherit}
+html .site-header .mobile-menu {background:#211e22;color:#f2ede9}
+html .site-header .mobile-menu a {color:#eee7df;border-color:#484047}
+html .hero {position:relative;isolation:isolate;background:radial-gradient(ellipse at 88% 50%,#51313a 0,transparent 53%),linear-gradient(115deg,#19171c 16%,#251b23 74%,#32232d);color:#f6eee5;overflow:hidden}
+.hero::before {content:"";position:absolute;z-index:-1;inset:0;opacity:.35;background:repeating-linear-gradient(124deg,transparent 0 110px,#b0937240 111px,transparent 112px 226px);mask-image:linear-gradient(90deg,transparent 17%,black)}
+.hero-layout {display:grid;grid-template-columns:1.1fr .9fr;gap:6%;align-items:center;min-height:0;max-width:1280px;padding-block:clamp(38px,5vw,76px)}
+.hero-content {padding:0}
+html .hero-eyebrow {color:var(--metal);font-size:.73rem;letter-spacing:.16em;margin-bottom:25px}
+html .hero-eyebrow .eyebrow-line {background:#b9a17d;width:38px}
+html .hero-eyebrow .eyebrow-dot {background:var(--metal);border-radius:0;transform:rotate(45deg)}
+html .hero h1 {font:400 clamp(64px,7.35vw,110px)/1.02 var(--display);letter-spacing:-.067em;color:#fff8ee}
+html .hero h1 em {font-weight:400;color:#e6c89a;letter-spacing:-.066em}
+html .hero-lead {font-size:clamp(1rem,1.24vw,1.14rem);line-height:1.68;color:#dad1d1;max-width:440px;margin-top:25px}
+html .hero-cta-row {margin-top:32px;gap:25px}
+html .hero .btn-dark {background:#efe2c8;color:#2b2223;border:1px solid #efe2c8;border-radius:3px}
+html .hero .btn-dark:hover {background:#fff5df}
+html .hero .text-link,html .hero .btn-arrow,html .hero .text-link span {color:inherit}
+html .hero .text-link {color:#f3e8dc;border-color:#84757a}
+.art-cover {position:relative;align-self:center;justify-self:center;display:block;width:min(100%,390px);padding:10px;background:#272127;border:1px solid #bfa17b;box-shadow:0 22px 55px #09070a66;isolation:isolate}
+.art-cover::before {content:"";position:absolute;inset:6px -10px -9px 8px;border:1px solid #967553;z-index:-1;pointer-events:none}
+.cover-image {aspect-ratio:1/.99;overflow:hidden;background:#ddcecb}
+.cover-image img {width:100%;height:100%;object-fit:cover;object-position:50% 38%;filter:saturate(.78);transition:transform .45s}
+.art-cover:hover img {transform:scale(1.035)}
+.cover-caption {display:flex;align-items:center;gap:12px;padding:16px 6px 6px;font:italic 21px/1.1 var(--display);color:#f4eadc}
+.cover-star {font-style:normal;color:#dcc198;font-size:1.25em}
+.cover-line {margin-left:auto;width:22%;height:1px;background:#806d5a}
+html .section-pad {padding-block:clamp(56px,7vw,100px)}
+html :is(.studio,.visuals,.credit-section) {background:var(--paper)}
+html :is(.focus,.approach,.sub-hero,.invite-strip) {background:var(--bg)}
+html .sub-hero-art,html .genre-card {border-radius:4px}
+html :is(h2,h3,.sub-hero-copy h1,.credits-intro h1,.vn-identity h1) {font-weight:400;letter-spacing:-.045em}
+html :is(.section-heading,.focus-heading,.visuals-head,.sub-hero-copy,.credits-intro) :is(h1,h2) em {color:var(--blue-deep)}
+html :is(.studio-text,.focus-heading,.visuals-head-aside,.sub-hero-copy,.credits-intro)>p {font-size:1rem;color:var(--sub);line-height:1.75}
+html .eyebrow,html .section-index {color:var(--blue-deep)}
+html .contact,html .sub-footer {background:#211c22}
+html .contact .eyebrow,html .contact .section-index {color:var(--metal)}
+html .contact-intro>p {color:#e2d6d6}
+html .btn-dark {border-radius:3px;background:#7c283c;color:#fff8ee}
+html .btn-dark:hover {background:#692034}
+a:focus-visible,button:focus-visible {outline:3px solid #bd8148;outline-offset:4px}
+@media(max-width:760px) {
+  html .nav-shell {height:64px}
+  .hero-layout {display:grid;grid-template-columns:1fr;padding-block:38px 36px;gap:30px}
+  .hero-content {order:0}
+  html .hero h1 {font-size:clamp(56px,12vw,83px)}
+  html .hero-eyebrow {margin-bottom:19px;font-size:.68rem}
+  html .hero-lead {margin-top:17px}
+  html .hero-cta-row {margin-top:22px}
+  .art-cover {justify-self:stretch;width:100%;padding:7px}
+  .cover-image {aspect-ratio:1.9}
+  .cover-image img {object-position:50% 35%}
+  .cover-caption {padding:10px 5px 3px;font-size:18px}
+}
+@media(prefers-reduced-motion:reduce) {.art-cover img {transition:none}}
+html .hero .hero-eyebrow {color:var(--metal)}
+html .desktop-nav {gap:clamp(12px,1.6vw,25px)}
+html .site-header .desktop-nav a {font-size:.81rem;font-weight:600}
+html .section-index {margin-right:2px}
+html .focus-disclaimer {font-size:.8rem;color:var(--sub)}
+html .studio-text::before {color:var(--blue-deep)}
+@media(max-width:420px){html .site-header .nav-shell {gap:8px}html .brand {gap:7px}html .brand-copy strong {font-size:18px}html .brand-mark {width:25px;height:36px}}

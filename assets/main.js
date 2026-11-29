@@ -393,7 +393,7 @@ function detectBrowserLocale() {
 let locale = detectBrowserLocale();
 const langBtn = document.querySelector('#langBtn');
 const themeBtn = document.querySelector('#themeToggle');
-function setTheme(theme) {
+function setTheme(theme, remember = false) {
   const isDark = theme === 'dark';
   root.dataset.theme = isDark ? 'dark' : 'light';
   root.style.colorScheme = isDark ? 'dark' : 'light';
@@ -404,15 +404,16 @@ function setTheme(theme) {
     themeBtn.title = label;
   }
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute('content', isDark ? '#101824' : '#f8f9fc');
+  if (meta) meta.setAttribute('content', isDark ? '#17191d' : '#faf8f3');
   try {
-    localStorage.setItem('aderion-theme', isDark ? 'dark' : 'light');
+    if (remember) localStorage.setItem('aderion-theme', isDark ? 'dark' : 'light');
   } catch (_) {}
 }
 themeBtn?.addEventListener('click', () =>
-  setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'),
+  setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark', true),
 );
 
+document.addEventListener('aderion-theme-change', event => setTheme(event.detail));
 const header = document.querySelector('#siteHeader');
 const progressBar = document.querySelector('#progressBar');
 const menuToggle = document.querySelector('#menuToggle');

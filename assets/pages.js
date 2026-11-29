@@ -381,7 +381,7 @@ function applyLiveProfile(card, p) {
 
   const nameEl = card.querySelector('.member-identity h3');
   const resolvedName = p.globalName || p.username;
-  if (resolvedName && nameEl) nameEl.textContent = resolvedName;
+  if (resolvedName && nameEl && !card.hasAttribute('data-name-pinned')) nameEl.textContent = resolvedName;
 
   if (p.username) {
     const identityEl = card.querySelector('.member-identity');
@@ -635,7 +635,7 @@ function renderCreditsFromData(data) {
             translations[locale]?.creditRole || (locale === 'tr' ? 'STÜDYO ROLÜ' : 'STUDIO ROLE');
 
           return `
-        <article class="member-card reveal in-view" data-member-id="${escapeHtml(memberId)}" data-discord-id="${escapeHtml(discordId)}"${member.banner ? ' data-banner-pinned="1"' : ''}>
+        <article class="member-card reveal in-view" data-member-id="${escapeHtml(memberId)}" data-discord-id="${escapeHtml(discordId)}"${member.displayName ? ' data-name-pinned' : ''}${member.banner ? ' data-banner-pinned="1"' : ''}>
           <div class="member-banner"${bannerSrc ? ` data-banner-bg="${escapeHtml(bannerSrc)}"` : ''}>
             ${bannerSrc ? `<img src="${escapeHtml(bannerSrc)}" alt="${escapeHtml(name)} Banner" class="member-banner-img" loading="lazy" data-img-error="banner" data-discord-id="${escapeHtml(discordId)}">` : ''}
             <span class="member-banner-label">ADERION / CORE TEAM</span>

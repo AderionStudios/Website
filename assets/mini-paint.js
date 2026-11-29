@@ -166,7 +166,7 @@
     const t = I18N[currentLang];
     rootEl.dataset.theme = isDark ? 'dark' : 'light';
     rootEl.style.colorScheme = isDark ? 'dark' : 'light';
-    if (themeMeta) themeMeta.setAttribute('content', isDark ? '#101824' : '#f8f9fc');
+    if (themeMeta) themeMeta.setAttribute('content', isDark ? '#17191d' : '#faf8f3');
     if (themeToggleBtn) {
       themeToggleBtn.setAttribute('aria-pressed', String(isDark));
       const actionText = isDark ? t.themeToLight : t.themeToDark;
@@ -178,6 +178,7 @@
     }
   }
 
+  document.addEventListener('aderion-theme-change', event => syncThemeUI(event.detail));
   themeToggleBtn?.addEventListener('click', () => {
     const next = rootEl.dataset.theme === 'dark' ? 'light' : 'dark';
     syncThemeUI(next);

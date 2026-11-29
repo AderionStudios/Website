@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#f7f8fc">
+  <meta name="theme-color" content="#faf8f3">
   <meta name="description" content="Aderion Studios — Visual Novel, Voxel ve hikâye odaklı 2D oyun dünyaları kurmak üzere yola çıkan bağımsız oyun stüdyosu.">
   <meta property="og:title" content="Aderion Studios — Hikâyelerin içine doğru">
   <meta property="og:description" content="Visual Novel, Voxel ve hikâye odaklı 2D oyunlar. Küçük bir kıvılcımla başlayan dünyalar.">
   <title>Aderion Studios — Hikâyelerin İçine Doğru</title>
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
-  <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
   <script src="assets/theme-init.js"></script><link rel="stylesheet" href="assets/styles.css">
   <script src="assets/main.js" defer></script>
+<link rel="stylesheet" href="assets/brand.css">
+  <link rel="stylesheet" href="assets/themes.css">
+  <link rel="icon" type="image/png" href="assets/images/brand-mark.png">
 </head>
 <body data-page="home">
   <a class="skip-link" href="#main">İçeriğe geç</a>
@@ -25,8 +25,8 @@
 
   <header class="site-header" id="siteHeader">
     <div class="container nav-shell">
-      <a class="brand" href="#top" aria-label="Aderion Studios ana sayfa">
-        <img class="brand-mark brand-mark-image" src="assets/images/aderion-logo.svg" alt="Aderion Studios logo" width="46" height="46">
+      <a class="brand" href="#top" aria-label="Aderion Studios ana sayfa"><img class="brand-dark" src="assets/images/brand-dark.png" width="800" height="208" alt="">
+        <img class="brand-mark brand-mark-image" src="assets/images/brand-mark.png" alt="Aderion Studios logo" width="46" height="46">
         <span class="brand-copy"><strong>ADERION</strong><small>STUDIOS<span class="brand-period">.</span></small></span>
       </a>
 
@@ -71,18 +71,14 @@
             <a class="btn btn-dark" href="#focus"><span data-t="heroButton">Dünyamızı keşfet</span><span class="btn-arrow" aria-hidden="true">↗</span></a>
             <a class="text-link" href="studio.html"><span data-t="heroSecondary">Bizi tanı</span><span aria-hidden="true">→</span></a>
           </div>
-          <div class="hero-badges" aria-label="Odak alanlarımız"><span>VISUAL NOVEL - A Story With Dennis</span><span>VOXEL</span><span>2D STORIES</span></div>
+
         </div>
-        <div class="hero-media" aria-label="Anime illüstrasyonu">
-          <div class="hero-media-glow" aria-hidden="true"></div>
-          <div class="hero-image-wrap">
-            <img src="assets/images/hero.webp" alt="Gümüş saçlı anime karakterinin pastel tonlarda illüstrasyonu" fetchpriority="high">
-          </div>
-          <div class="hero-media-caption"><span class="caption-corner" aria-hidden="true">✳</span><span>AN ARTISTIC POINT OF VIEW <span class="slash">/</span> 001</span></div>
-          <div class="hero-paper-stamp" aria-hidden="true"><span>WE LOVE</span><b>STORIES</b><span>↗</span></div>
-        </div>
+        <a class="art-cover" href="#visuals" aria-labelledby="coverLabel">
+            <div class="cover-image"><img src="assets/images/detail-portrait.webp" fetchpriority="high" alt=""></div>
+            <div class="cover-caption"><span class="cover-star" aria-hidden="true">✧</span><span id="coverLabel" data-t="navVisuals">Görsel dünya</span><span class="cover-line"></span></div>
+          </a>
       </div>
-      <div class="container hero-bottom"><span data-t="heroBottom">DUYGUSU OLAN DÜNYALAR TASARLIYORUZ.</span><span class="hero-bottom-right">SCROLL TO EXPLORE <span>↓</span></span></div>
+
     </section>
 
     <section class="studio section-pad" id="studio">

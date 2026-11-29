@@ -1,63 +1,63 @@
 :root {
-  --bg: #f8f9fc;
+  --bg: #fcfaf8;
   --surface: #ffffff;
-  --surface-soft: #f2f5fa;
-  --soft: #edf2fa;
-  --ink: #1d293d;
-  --ink-deep: #162134;
-  --sub: #68748a;
-  --eyebrow: #728198;
-  --index: #95a5ba;
-  --border: rgba(15, 23, 42, 0.09);
-  --border-strong: #d6deec;
-  --accent: #3b6cff;
-  --accent-hover: #2d5be6;
-  --accent-soft: rgba(59, 108, 255, 0.10);
-  --blue: #8aa9e5;
-  --blue-deep: #5a7db9;
+  --surface-soft: #faf7f2;
+  --soft: #faf4ed;
+  --ink: #461419;
+  --ink-deep: #3b0f13;
+  --sub: #996e59;
+  --eyebrow: #a77a63;
+  --index: #c49e8b;
+  --border: rgba(48,9,13, 0.09);
+  --border-strong: #eee3d4;
+  --accent: #db885f;
+  --accent-hover: #d4703f;
+  --accent-soft: rgba(219,136,95, 0.10);
+  --blue: #e5a88a;
+  --blue-deep: #c7754c;
   --danger: #dc2626;
   --danger-soft: rgba(220, 38, 38, 0.08);
   --success: #16a34a;
   --success-soft: rgba(22, 163, 74, 0.12);
   --warning: #d97706;
   --warning-soft: rgba(217, 119, 6, 0.12);
-  --topbar-bg: rgba(250, 251, 253, 0.92);
-  --stage-bg: radial-gradient(ellipse 58% 55% at 86% 18%, rgba(214, 227, 250, 0.65), transparent 76%), #f2f5fa;
+  --topbar-bg: rgba(253,252,250, 0.92);
+  --stage-bg: radial-gradient(ellipse 58% 55% at 86% 18%, rgba(246,234,218, 0.65), transparent 76%), #faf7f2;
   --hint-bg: rgba(255, 255, 255, 0.88);
   --radius: 12px;
-  --shadow: 0 16px 42px rgba(23, 36, 58, 0.08);
-  --card-shadow: 0 6px 20px rgba(23, 36, 58, 0.035);
+  --shadow: 0 16px 42px rgba(66,15,20, 0.08);
+  --card-shadow: 0 6px 20px rgba(66,15,20, 0.035);
   --serif: 'Playfair Display', Georgia, serif;
   --heading: 'Manrope', Arial, sans-serif;
   --body: 'DM Sans', Arial, sans-serif;
 }
 
 html[data-theme="dark"] {
-  --bg: #101824;
-  --surface: #182435;
-  --surface-soft: #1c2b3e;
-  --soft: #1f3047;
-  --ink: #e8eef9;
-  --ink-deep: #f5f8ff;
-  --sub: #aabbd3;
-  --eyebrow: #95acc9;
-  --index: #7d9bbf;
-  --border: #283a51;
-  --border-strong: #394d66;
-  --accent: #4f80ff;
-  --accent-hover: #6c96ff;
-  --accent-soft: rgba(79, 128, 255, 0.18);
-  --blue: #a2c4fa;
-  --blue-deep: #b4cdf8;
+  --bg: #290b0e;
+  --surface: #3d1015;
+  --surface-soft: #471319;
+  --soft: #51151b;
+  --ink: #f9f2e8;
+  --ink-deep: #fdfaf7;
+  --sub: #d8c2a5;
+  --eyebrow: #d3a38b;
+  --index: #cb8f71;
+  --border: #5d1c23;
+  --border-strong: #762931;
+  --accent: #de9470;
+  --accent-hover: #e4a687;
+  --accent-soft: rgba(222,148,112, 0.18);
+  --blue: #ecd2b0;
+  --blue-deep: #efdabd;
   --danger: #ff6b7a;
   --danger-soft: rgba(255, 107, 122, 0.14);
   --success: #4ade80;
   --success-soft: rgba(74, 222, 128, 0.15);
   --warning: #fbbf24;
   --warning-soft: rgba(251, 191, 36, 0.16);
-  --topbar-bg: rgba(15, 23, 35, 0.93);
-  --stage-bg: radial-gradient(ellipse 55% 60% at 85% 24%, rgba(49, 76, 116, 0.34), transparent 79%), #0d141f;
-  --hint-bg: rgba(24, 36, 53, 0.86);
+  --topbar-bg: rgba(40,10,13, 0.93);
+  --stage-bg: radial-gradient(ellipse 55% 60% at 85% 24%, rgba(132,32,43, 0.34), transparent 79%), #23090b;
+  --hint-bg: rgba(61,16,21, 0.86);
   --shadow: 0 22px 52px rgba(0, 0, 0, 0.42);
   --card-shadow: 0 10px 26px rgba(0, 0, 0, 0.18);
 }
@@ -82,12 +82,12 @@ html, body {
 }
 
 ::selection {
-  background: #c4d6f5;
-  color: #19253a;
+  background: #f2dfc7;
+  color: #421116;
 }
 
 html[data-theme="dark"] ::selection {
-  background: #45699d;
+  background: #ab5d37;
   color: #ffffff;
 }
 
@@ -149,7 +149,7 @@ a {
   border-radius: 50%;
   background: #e8dbd1;
   border: 1px solid rgba(153, 119, 72, 0.38);
-  box-shadow: 0 6px 16px rgba(8, 16, 34, 0.16);
+  box-shadow: 0 6px 16px rgba(36,6,9, 0.16);
 }
 
 .brand-wordmark {
@@ -282,14 +282,14 @@ button:focus-visible {
 
 .btn-group button:hover:not(.active) {
   color: var(--ink);
-  background: rgba(59, 108, 255, 0.05);
+  background: rgba(219,136,95, 0.05);
 }
 
 .btn-group button.active {
   background: var(--surface);
   color: var(--accent);
   font-weight: 700;
-  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+  box-shadow: 0 2px 8px rgba(48,9,13, 0.08);
 }
 
 html[data-theme="dark"] .btn-group button.active {
@@ -312,7 +312,7 @@ html[data-theme="dark"] .btn-group button.active {
   border-color: var(--accent);
   color: #ffffff;
   font-weight: 700;
-  box-shadow: 0 6px 16px rgba(59, 108, 255, 0.22);
+  box-shadow: 0 6px 16px rgba(219,136,95, 0.22);
 }
 
 .btn-primary:hover:not(:disabled) {
@@ -434,7 +434,7 @@ html[data-theme="dark"] .theme-sun {
 
 .tool-btn.active {
   background: var(--accent-soft);
-  border-color: rgba(59, 108, 255, 0.35);
+  border-color: rgba(219,136,95, 0.35);
   color: var(--accent);
   font-weight: 700;
 }
@@ -482,27 +482,27 @@ html[data-theme="dark"] .theme-sun {
 }
 
 .canvas-frame.bg-dark {
-  background: #181a20;
+  background: #261214;
 }
 
 .canvas-frame.bg-transparent {
-  background-color: #f1f5f9;
+  background-color: #faf6f0;
   background-image:
-    linear-gradient(45deg, #e2e8f0 25%, transparent 25%),
-    linear-gradient(-45deg, #e2e8f0 25%, transparent 25%),
-    linear-gradient(45deg, transparent 75%, #e2e8f0 75%),
-    linear-gradient(-45deg, transparent 75%, #e2e8f0 75%);
+    linear-gradient(45deg, #f2eae0 25%, transparent 25%),
+    linear-gradient(-45deg, #f2eae0 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #f2eae0 75%),
+    linear-gradient(-45deg, transparent 75%, #f2eae0 75%);
   background-size: 24px 24px;
   background-position: 0 0, 0 12px, 12px -12px, -12px 0;
 }
 
 html[data-theme="dark"] .canvas-frame.bg-transparent {
-  background-color: #1e222d;
+  background-color: #34171a;
   background-image:
-    linear-gradient(45deg, #2a3040 25%, transparent 25%),
-    linear-gradient(-45deg, #2a3040 25%, transparent 25%),
-    linear-gradient(45deg, transparent 75%, #2a3040 75%),
-    linear-gradient(-45deg, transparent 75%, #2a3040 75%);
+    linear-gradient(45deg, #4b1f24 25%, transparent 25%),
+    linear-gradient(-45deg, #4b1f24 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #4b1f24 75%),
+    linear-gradient(-45deg, transparent 75%, #4b1f24 75%);
 }
 
 .canvas-frame canvas {
@@ -538,7 +538,7 @@ html[data-theme="dark"] .canvas-frame.bg-transparent {
   color: var(--sub);
   pointer-events: none;
   white-space: nowrap;
-  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+  box-shadow: 0 6px 18px rgba(48,9,13, 0.06);
 }
 
 .stage-hint b {
@@ -678,7 +678,7 @@ input[type="color"] {
   aspect-ratio: 1;
   padding: 0;
   border-radius: 7px;
-  border: 1px solid rgba(15, 23, 42, 0.14);
+  border: 1px solid rgba(48,9,13, 0.14);
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18);
 }
 

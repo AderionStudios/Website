@@ -1,0 +1,80 @@
+/* Shared semantic colors for editorial pages and the drawing workspace. */
+:root[data-theme] {
+  --bg:#f3f0e9; --paper:#fffdf8; --soft:#eae6de; --ink:#292725; --ink-deep:#201e1d;
+  --sub:#595650; --stroke:#c9c2b5; --accent:#820101; --accent-fill:var(--accent); --accent-hover:#690100; --accent-edge:var(--accent-fill); --accent-display:var(--accent);
+  --on-accent:#fffaf6; --blue-deep:var(--accent); --blue:var(--accent);
+  --metal:#795a2d; --header:#faf8f3; --hero-glow:#ebe0cd; --plate:#faf6ec;
+  --surface:var(--paper); --surface-soft:var(--bg); --border:var(--stroke);
+  --border-strong:var(--stroke); --accent-soft:color-mix(in srgb,var(--accent) 10%,var(--paper));
+  --eyebrow:var(--metal); --index:var(--sub); --topbar-bg:var(--header);
+  --stage-bg:var(--soft); --hint-bg:var(--paper);
+}
+:root[data-theme="dark"] {
+  --bg:#17191d; --paper:#202328; --soft:#2b2e34; --ink:#eeeae4; --ink-deep:#faf6ef;
+  --sub:#c1bdb7; --stroke:#494a4d; --accent:#ff6859; --accent-fill:#750101; --accent-hover:#97170f; --accent-edge:#c94e40; --accent-display:#e14739;
+  --on-accent:#fff8f1; --metal:#d4b684; --header:#17191d; --hero-glow:#302a30; --plate:#29292e;
+}
+:root[data-theme] body {background:var(--bg);color:var(--ink)}
+:root[data-theme] .site-header {background:var(--header);color:var(--ink-deep);border-color:var(--stroke)}
+:root[data-theme] .site-header :is(.lang-btn,.desktop-nav a,.brand-copy strong) {color:var(--ink)}
+:root[data-theme] .site-header :is(.brand-copy small,.lang-btn span) {color:var(--metal)}
+:root[data-theme] .site-header .desktop-nav a:is(:hover,.active) {color:var(--accent);text-decoration:underline;text-underline-offset:6px}
+:root[data-theme] .site-header :is(.menu-toggle,.theme-toggle,.mobile-menu) {background:var(--paper);border-color:var(--stroke);color:var(--ink)}
+:root[data-theme] .site-header .menu-toggle span {background:var(--ink)}
+:root[data-theme] .site-header .mobile-menu :is(a,p) {color:var(--ink);border-color:var(--stroke)}
+:root[data-theme] .hero {background:radial-gradient(ellipse at 82% 45%,var(--hero-glow),transparent 57%),var(--bg);color:var(--ink);border-bottom:1px solid var(--stroke)}
+:root[data-theme] .hero::before {background:repeating-linear-gradient(128deg,transparent 0 112px,color-mix(in srgb,var(--metal) 38%,transparent) 113px,transparent 114px 224px)}
+:root[data-theme] .hero h1 {color:var(--ink-deep)}
+:root[data-theme] .hero h1 em {color:var(--accent-display)}
+:root[data-theme] .hero .hero-eyebrow {color:var(--metal)}
+:root[data-theme] .hero-lead {color:var(--sub)}
+:root[data-theme] .hero .text-link {color:var(--ink);border-color:var(--stroke)}
+:root[data-theme] :is(.btn-dark,.hero .btn-dark,.site-header .nav-contact,.form-submit,.btn-primary,.filter-chip.is-active,.tool-btn.active,.member-discord) {background:var(--accent-fill);color:var(--on-accent);border-color:var(--accent-edge);box-shadow:none}
+:root[data-theme] :is(.btn-dark,.hero .btn-dark,.site-header .nav-contact,.form-submit,.btn-primary,.member-discord):hover {background:var(--accent-hover);color:var(--on-accent)}
+:root[data-theme] :is(.btn-dark,.nav-contact) span {color:inherit}
+:root[data-theme] .art-cover {background:var(--plate);border-color:var(--stroke);border-radius:85px 4px 4px 4px;box-shadow:0 16px 40px color-mix(in srgb,var(--ink) 9%,transparent)}
+:root[data-theme] .cover-image {border-radius:75px 1px 1px 1px}
+:root[data-theme] .art-cover::before {inset:7px -8px -8px 8px;border-color:var(--metal);border-radius:85px 4px 4px 4px}
+:root[data-theme] .cover-caption {color:var(--ink)}
+:root[data-theme] .cover-star {color:var(--metal)}
+:root[data-theme] :is(.studio,.approach,.positions-section,.roadmap-section,.credit-section,.chapter-section) {background:var(--paper);color:var(--ink)}
+:root[data-theme] :is(.focus,.visuals,.sub-hero,.invite-strip,.application-section,.value-section,.little-join) {background:var(--bg);color:var(--ink)}
+:root[data-theme] :is(.role-card,.application-form-panel,.member-card,.value-card,.roadmap-step,.contact-form-card,.gallery-arrow,.filter-chip:not(.is-active),.member-socials a) {background:var(--paper);color:var(--ink);border-color:var(--stroke)}
+:root[data-theme] :is(.member-role-badge,.member-status,.value-icon) {background:var(--accent-soft);color:var(--accent);border-color:var(--stroke)}
+:root[data-theme] :is(.eyebrow,.section-index,.credits-overline,.form-panel-head,.contact-form-top,.role-apply,.gallery-count b,.gallery-item figcaption span:last-child) {color:var(--accent)}
+:root[data-theme] :is(.large-copy,.chapter-lead,.member-role strong,.field label,.check-consent,.gallery-arrow,.underlined-link,.apply-steps div) {color:var(--ink)}
+:root[data-theme] :is(.muted-copy,.chapter-paragraph,.focus-disclaimer,.sub-hero-foot,.privacy-note,.department-count,.form-hint,.role-top,.member-role span,.member-role small,.member-identity span,.gallery-bottom,.gallery-item figcaption span:first-child,.principle-number,.roadmap-step-top span:first-child) {color:var(--sub)}
+:root[data-theme] :is(.role-card,.principle,.value-card,.roadmap-step,.focus-heading,.approach-top,.visuals-head-aside,.invite-shell,.positions-heading,.roadmap-heading,.application-aside,.credits-intro,.sub-hero-copy)>p {color:var(--sub)}
+:root[data-theme] :is(.field,#contactForm) :is(input,textarea,select,option) {color:var(--ink);background:var(--paper);border-color:var(--stroke)}
+:root[data-theme] :is(.field,#contactForm) ::placeholder {color:var(--sub)}
+:root[data-theme] :is(.principle,.department-heading,.form-panel-head,.apply-steps,.member-role,.contact-form-top) {border-color:var(--stroke)}
+:root[data-theme] :is(.contact,.sub-footer,.sub-cta-band) {background:#222226;color:#f6f1eb}
+:root[data-theme] :is(.contact,.sub-footer,.sub-cta-band) :is(.section-index,.eyebrow,.footer-connect-label,.footer-connect-handle,.contact-footnote) {color:#d8c29f}
+:root[data-theme] :is(a,button,input,textarea,select):focus-visible {outline:3px solid var(--metal);outline-offset:3px}
+@media(max-width:760px) {
+  :root[data-theme] .art-cover,:root[data-theme] .art-cover::before {border-top-left-radius:48px}
+  :root[data-theme] .cover-image {border-top-left-radius:41px}
+  :root[data-theme] .hero .hero-eyebrow {flex-wrap:wrap;line-height:1.4;row-gap:5px}
+}
+:root[data-theme] .site-header .brand-mark {background:transparent;border:0;box-shadow:none}
+:root[data-theme] :is(.department-index,.credits-aside,.credits-intro p,.role-bottom small,.sub-hero-actions .text-link span) {color:var(--sub)}
+:root[data-theme] #hud-mode {background:var(--accent-soft);color:var(--accent)}
+:root[data-theme] .has-js .reveal, html.has-js[data-theme] .reveal {opacity:1;transform:none}
+@media (prefers-reduced-motion:no-preference) {
+  html.has-js[data-theme] .reveal.in-view {animation:section-arrival .32s ease-out}
+  @keyframes section-arrival {from {transform:translateY(5px)} to {transform:translateY(0)}}
+}
+:root[data-theme] .invite-shell p,:root[data-theme] .value-card>span,:root[data-theme] .roadmap-step-top span,:root[data-theme] .apply-steps b {color:var(--sub)}
+:root[data-theme] .roadmap-step-top span:last-child {background:var(--soft);color:var(--ink)}
+:root[data-theme] :is(.sub-cta-band,.contact) .light-eyebrow,:root[data-theme] :is(.sub-cta-band,.contact) .light-eyebrow span {color:#eddcc2}
+:root[data-theme] .contact .contact-intro .light-eyebrow .section-index {color:#eddcc2}
+.brand > .brand-dark {display:none}
+:root[data-theme="dark"] .brand > :is(.brand-mark,.brand-copy,.brand-wordmark) {display:none}
+:root[data-theme="dark"] .brand > .brand-dark {display:block;width:174px;height:auto;flex-shrink:0}
+@media(max-width:760px) {
+  :root[data-theme="dark"] .brand > .brand-dark {width:142px}
+  :root[data-theme="dark"] .brand-cluster .brand > .brand-dark {width:119px}
+}
+@media(max-width:360px) {
+  :root[data-theme="dark"] .brand > .brand-dark {width:124px}
+}
