@@ -73,16 +73,7 @@
           "name": "Flaouve",
           "handle": "@flaouve",
           "displayName": "Flaouve"
-        }
-      ]
-    },
-    {
-      "id": "art",
-      "code": "03",
-      "badge": "DEP // 03",
-      "title_tr": "Stüdyo Yönetimi",
-      "title_en": "Studio Management",
-      "members": [
+        },
         {
           "id": "lazona",
           "discordId": "1218982625423659129",
@@ -102,6 +93,15 @@
           },
           "displayName": "Lazona"
         },
+      ]
+    },
+    {
+      "id": "art",
+      "code": "03",
+      "badge": "DEP // 03",
+      "title_tr": "Teknik Sanat Departmanı",
+      "title_en": "Technical Art Department",
+      "members": [
         {
           "id": "shape",
           "discordId": "984218961572937738",
