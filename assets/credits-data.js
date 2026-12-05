@@ -139,36 +139,9 @@ window.ADERION_CREDITS = {
       ]
     },
     {
-      "id": "dev",
+      "id": "community",
       "code": "04",
       "badge": "DEP // 04",
-      "title_tr": "Yazılım Geliştirme Departmanı",
-      "title_en": "Developer Department",
-      "members": [
-        {
-          "id": "gunepi",
-          "discordId": "1062416790380105738",
-          "roleBadge": "Backend/Game Dev",
-          "role_tr": "Backend / Oyun Geliştiricisi",
-          "role_en": "Backend/Game Dev",
-          "meta_tr": "Yazılım Geliştirme Departmanı",
-          "meta_en": "Developer Department",
-          "pronouns": "he/him",
-          "avatarExt": "png",
-          "name": "Gunepi",
-          "handle": "@rovc",
-          "links": {
-            "github": "https://github.com/Rovc-11",
-            "steam": "https://steamcommunity.com/id/gunepi/"
-          },
-          "displayName": "Gunepi"
-        }
-      ]
-    },
-    {
-      "id": "community",
-      "code": "05",
-      "badge": "DEP // 05",
       "title_tr": "Topluluk Departmanı",
       "title_en": "Community Department",
       "members": [
